@@ -1,0 +1,206 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #fff;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: #003366;
+    color: white;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* Secciones */
+.contenedor-secciones {
+    padding: 20px;
+}
+
+.seccion {
+    display: none;
+    opacity: 0;
+    transform: translateX(50px);
+    transition: all 0.5s ease;
+}
+
+.seccion.activo {
+    display: block;
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.seccion.salir {
+    opacity: 0;
+    transform: translateX(-50px);
+}
+
+/* Banner */
+.banner {
+    background: url('img/fachada\ fdr.jpg') center/cover no-repeat;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.banner-contenido h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.banner-contenido p {
+    font-size: 1.2rem;
+}
+
+/* Galería historia */
+.galeria-historia {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.galeria-historia img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Carreras grid */
+.carreras-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas fijas */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+
+.carrera-card {
+    background: #f2f2f2;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.carrera-card:hover {
+    transform: translateY(-5px);
+}
+
+.carrera-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Promoción 2025 - Fotos más alargadas */
+.promo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.persona-card {
+    perspective: 1000px;
+}
+
+.persona-inner {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Más alto para retrato completo */
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.persona-card:hover .persona-inner {
+    transform: rotateY(180deg);
+}
+
+.persona-front, .persona-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.persona-front img {
+    width: 100%;
+    height: 400px; /* Imagen más larga para ver bien los rostros */
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.persona-front h3 {
+    font-size: 1rem;
+}
+
+.persona-back {
+    background: #003366;
+    color: white;
+    transform: rotateY(180deg);
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
